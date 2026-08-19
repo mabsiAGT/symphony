@@ -18,6 +18,10 @@ Symphony works best in codebases that have adopted
 [harness engineering](https://openai.com/index/harness-engineering/). Symphony is the next step --
 moving from managing coding agents to managing work that needs to get done.
 
+For a map of the current repository, including what the implementation work is
+focused on and where the main code lives, see
+[docs/repo-overview.md](docs/repo-overview.md).
+
 ### Option 1. Make your own
 
 Tell your favorite coding agent to build Symphony in a programming language of your choice:
